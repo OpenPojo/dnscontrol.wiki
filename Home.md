@@ -1,3 +1,4 @@
+## Why DNSControl?
 This project was built because of the need to have more routing control on which DNS servers are consulted for which entries.
 
 DNSControl was created to solve any of the following needs:
