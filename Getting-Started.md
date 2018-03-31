@@ -27,12 +27,17 @@ www.openpojo.com=10.1.1.1
 
 # Suppress any queries that you'd like to never resolve
 hiddenhost.openpojo.com=
+
+# Finally if you want to use your current system's DNS servers without having to know the entries.
+unchanged.resolution.openpojo.com=SYSTEM
 ```
 3. Set your environment values, ultimately Java should start and have the following two parameters at a minimum set on it:  
   3.1. sun.net.spi.nameservice.provider.1=dns,dnscontrol  
   3.2. dnscontrol.conf.file=</path/where/dns_control_file>
+
 ```
-java -Dsun.net.spi.nameservice.provider.1=dns,dnscontrol dnscontrol.conf.file=/path/where/dns_control_file
+java -Dsun.net.spi.nameservice.provider.1=dns,dnscontrol \
+     -Ddnscontrol.conf.file=/path/where/dns_control_file
 ```
   * Note: If you're using Tomcat you can export your environment variables to be included like this:
 ```
