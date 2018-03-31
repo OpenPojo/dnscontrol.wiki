@@ -15,5 +15,5 @@ Additionally, there are some differences to how this behaves than in JDK 9.  JDK
 
 #### Resolution Priority in DNSControl
 1. Find entry in hosts file.
-2. Find if entry matches _localhost_ or _server name_ using network interfaces on the server
+2. Find if entry matches **_localhost_** or **_server name_** using network interfaces on the server
 3. Query DNS servers based on either the routing configuration exists, or fall back to the server configured dns entries.
